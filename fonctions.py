@@ -3,6 +3,7 @@ def afficher_menu():
     print("1. Ajouter une tâche")
     print("2. Afficher les tâches")
     print("3. Terminer une tâche")
+    print("4. Supprimer une tâche")
     print("0. Quitter")
 
 
@@ -24,7 +25,27 @@ def afficher(taches):
         print(f"{numero}. [{etat}] {tache['titre']}")
 
 
-def terminer(taches):
+def choisir(taches):
+    """Demande un numéro de tâche et renvoie son indice, ou None."""
     afficher(taches)
-    numero = int(input("Numéro de la tâche terminée : "))
-    taches[numero - 1]["terminee"] = True
+    if not taches:
+        return None
+    saisie = input("Numéro de la tâche : ").strip()
+    if saisie.isdecimal() and 1 <= int(saisie) <= len(taches):
+        return int(saisie) - 1
+    print("Numéro invalide.")
+    return None
+
+
+def terminer(taches):
+    indice = choisir(taches)
+    if indice is not None:
+        taches[indice]["terminee"] = True
+        print("Tâche terminée.")
+
+
+def supprimer(taches):
+    indice = choisir(taches)
+    if indice is not None:
+        del taches[indice]
+        print("Tâche supprimée.")
