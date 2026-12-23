@@ -21,4 +21,5 @@ Réalisé par DUBUIS Louise, classe H.
 - Git et GitHub
 
 ## Lancer le programme
-    python main.py
+    python src/main.py
+Avec Spyder : ouvrir src/main.py puis appuyer sur F5.
