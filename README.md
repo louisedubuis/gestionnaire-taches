@@ -2,6 +2,7 @@
 
 ## Contexte
 Projet réalisé dans le cadre d'un TP sur la gestion de versions avec Git et GitHub.
+Réalisé par DUBUIS Louise, classe H.
 
 ## Objectifs
 - Créer une application en ligne de commande pour gérer une liste de tâches.
