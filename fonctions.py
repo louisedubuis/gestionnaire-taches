@@ -1,3 +1,23 @@
+import json
+import os
+
+FICHIER = os.path.join(os.path.dirname(os.path.abspath(__file__)), "taches.json")
+
+
+def charger():
+    """Lit les tâches enregistrées (liste vide au premier lancement)."""
+    if not os.path.exists(FICHIER):
+        return []
+    with open(FICHIER, encoding="utf-8") as f:
+        return json.load(f)
+
+
+def sauvegarder(taches):
+    """Enregistre les tâches dans le fichier JSON."""
+    with open(FICHIER, "w", encoding="utf-8") as f:
+        json.dump(taches, f, ensure_ascii=False, indent=2)
+
+
 def afficher_menu():
     print("\n=== Gestionnaire de tâches ===")
     print("1. Ajouter une tâche")

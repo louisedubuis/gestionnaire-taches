@@ -1,8 +1,8 @@
-from fonctions import afficher_menu, ajouter, afficher, terminer, supprimer
+from fonctions import afficher_menu, ajouter, afficher, terminer, supprimer, charger, sauvegarder
 
 
 def main():
-    taches = []
+    taches = charger()
     while True:
         afficher_menu()
         choix = input("Votre choix : ").strip()
@@ -11,12 +11,15 @@ def main():
             break
         elif choix == "1":
             ajouter(taches)
+            sauvegarder(taches)
         elif choix == "2":
             afficher(taches)
         elif choix == "3":
             terminer(taches)
+            sauvegarder(taches)
         elif choix == "4":
             supprimer(taches)
+            sauvegarder(taches)
         else:
             print("Choix inconnu.")
 
