@@ -10,6 +10,7 @@ Projet réalisé dans le cadre d'un TP sur la gestion de versions avec Git et Gi
 
 ## Fonctionnalités réalisées
 - Menu principal et sortie du programme
+- Ajout et affichage des tâches
 
 ## Technologies utilisées
 - Python 3 (bibliothèque standard uniquement)
