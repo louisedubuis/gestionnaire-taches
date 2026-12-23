@@ -1,4 +1,4 @@
-from fonctions import afficher_menu, ajouter, afficher
+from fonctions import afficher_menu, ajouter, afficher, terminer
 
 
 def main():
@@ -13,6 +13,8 @@ def main():
             ajouter(taches)
         elif choix == "2":
             afficher(taches)
+        elif choix == "3":
+            terminer(taches)
         else:
             print("Choix inconnu.")
 
